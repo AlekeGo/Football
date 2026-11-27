@@ -1,0 +1,55 @@
+# Secrets
+.env
+.env.*
+.streamlit/secrets.toml
+secrets.toml
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Backups
+*.bak
+
+# Videos / temporary files
+*.mp4
+*.avi
+*.mov
+*.mkv
+temp/
+tmp/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Course materials
+Labs/
+Lectures/
+Database-System-Concepts-7th-Edition.pdf
+Databases*.pdf
+Final Examination*.pdf
+Examination instructions*.docx
+Syllabus*.pdf
+PROJECT_GUIDE.pdf
+
+# Old application versions / backups
+football_app_update.py
+football_app_v2.py
+football_app_v3.py
+football_app_v4.py
+player_viewer_backup_v1.py
+player_viewer_backup_v2.py
+
+# Local database
+*.db
+
+# Huge source 3D asset pack
+assets/models/Universal Base Characters*/

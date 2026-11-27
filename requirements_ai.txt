@@ -1,0 +1,8 @@
+# Extra packages for AI Match Analysis (light CPU pipeline: no torch, no ultralytics)
+onnxruntime
+opencv-python>=4.8
+numpy
+# Optional: lets OpenCV output be converted to H.264 so every browser can play it
+imageio-ffmpeg
+# Detection model (COCO, YOLOv8n ONNX, ~6 MB) must be at models/yolov8n.onnx
+# OpenAI is optional: set the OPENAI_API_KEY environment variable (no package needed).
